@@ -1,0 +1,52 @@
+class Node
+  {
+    int data;
+    Node next;
+    Node(int ele)
+        this.data=ele;
+        this.next=null;   
+  }
+   class Linkedlist{
+     Node head=null;tail=null;
+     void insert(int ele)
+     {
+       Node nw=new Node(ele);
+       if(head==null)
+         head=nw;
+         tail=nw;
+       
+       
+     }
+     else{
+       tail.next=nw;
+       tail=nw;
+       
+     }
+     void display()
+     {
+       Node tamp=head;
+       while(temp !=null)
+         {
+           System.out.print(temp data)
+             temp=temp.next
+         }
+       
+     }
+   }
+class main {
+  public static void main(String[]args)
+  {
+    Scanner sc = new Scanner(system.in);
+    Linkedlist ll = new Linkedlist ();
+    int n = sc.nextint() 
+    for(int i = 0, i < n,i++)  
+        {
+           int ele = sc.nextint()
+             ll.insert(ele);
+        } 
+          int k = sc.next()
+            ll swap(k,n);
+  }
+                         
+                         
+}
